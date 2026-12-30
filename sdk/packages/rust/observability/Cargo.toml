@@ -7,7 +7,6 @@ license = "Apache-2.0"
 authors = ["Motia LLC"]
 description = "OpenTelemetry and logging primitives shared across iii SDKs."
 repository = "https://github.com/iii-hq/iii"
-homepage = "https://github.com/iii-hq/iii"
 keywords = ["iii", "observability", "opentelemetry", "logger"]
 categories = ["api-bindings", "asynchronous", "development-tools"]
 

@@ -5691,10 +5691,7 @@ impl InMemoryLogStorage {
                     _ => {}
                 }
                 // Any matching [key, value] pair leaves the record out (OR)
-                if exclude.iter().any(|pair| pair.matches(log)) {
-                    return false;
-                }
-                true
+                !exclude.iter().any(|pair| pair.matches(log))
             })
             .cloned()
             .collect();

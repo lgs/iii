@@ -7,7 +7,6 @@ license = "Apache-2.0"
 authors = ["Motia LLC"]
 description = "Shared helper primitives across iii SDKs."
 repository = "https://github.com/iii-hq/iii"
-homepage = "https://github.com/iii-hq/iii"
 keywords = ["iii", "helpers"]
 categories = ["api-bindings", "asynchronous", "development-tools"]
 # This test reads the shared vectors in the repository (sdk/fixtures/redaction),

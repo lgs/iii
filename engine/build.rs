@@ -40,6 +40,18 @@ fn main() {
         return;
     }
 
+    let has_node_modules = ui_dir.join("node_modules").exists()
+        || manifest_dir
+            .parent()
+            .is_some_and(|root| root.join("node_modules").exists());
+    if assets_available && !has_node_modules {
+        println!(
+            "cargo:warning=node_modules is missing; using prebuilt observability UI assets from {} (run `pnpm install` to rebuild)",
+            dist_dir.display()
+        );
+        return;
+    }
+
     let status = match Command::new("pnpm")
         .args(["build"])
         .current_dir(&ui_dir)
